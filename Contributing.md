@@ -1,1 +1,3 @@
-Coming Soon, or not. The extension has parity across browsers and doesn't have much code. It should be pretty easy to edit.
+Coming Soon, or not...
+
+The extension has parity across browsers and doesn't have much code. It should be pretty easy to edit.
