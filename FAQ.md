@@ -2,3 +2,4 @@
 |--------------|------------|
 | Why are the links in the ReadMe broken? | The extension has been published but has not been accepted yet. Once it gets accepted, the links will work automatically. |
 | Why can I only access stories on the [Practice Hub](https://www.duolingo.com/practice-hub)? | Stories is the only thing from the practice hub that you can access as a free user. |
+| Will this have mobile support? | You can use Firefox android to install the extension through the add-on store. |
