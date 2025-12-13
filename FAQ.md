@@ -1,4 +1,4 @@
 | **Question** | **Answer** |
 |--------------|------------|
-| Why are the links in the ReadMe broken? | The extension has been published but has not been accepted yet. Once they are accepted, they will work automatically. |
+| Why are the links in the ReadMe broken? | The extension has been published but has not been accepted yet. Once it gets accepted, the links will work automatically. |
 | Why can I only access stories on the [Practice Hub](https://www.duolingo.com/practice-hub)? | Stories is the only thing from the practice hub that you can access as a free user. |
